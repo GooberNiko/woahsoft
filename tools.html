@@ -6,129 +6,108 @@
 <title>WoahSoft Tools</title>
 <link rel="stylesheet" type="text/css" href="style.css">
 </head>
-<body bgcolor="#26336f" background="img/bg.gif" text="#000000" link="#0000cc" vlink="#660099">
-
-<table class="main" width="780" align="center" border="0" cellspacing="0" cellpadding="0" bgcolor="#ffffff">
-<tr><td class="top" colspan="2" align="center">
-<a href="index.html"><img src="img/tools.gif" width="534" height="113" border="0" alt="WoahSoft Tools"></a>
-</td></tr>
+<body bgcolor="#ffffff" text="#000000" link="#0000ee" vlink="#551a8b" alink="#ff0000">
+<center>
+<a href="index.html"><img class="logo" src="img/tools.gif" width="534" height="113" border="0" alt="WoahSoft Tools"></a>
+<table class="nav" width="760" border="0" cellspacing="1" cellpadding="4" bgcolor="#ffffff"><tr><td align="center"><a href="index.html">Home</a></td><td align="center" class=on><a href="tools.html">Tools</a></td><td align="center"><a href="games.html">Games</a></td><td align="center"><a href="archive.html">Archive</a></td><td align="center"><a href="about.html">About</a></td></tr></table>
+</center>
+<table class="page" width="760" align="center" border="0" cellspacing="0" cellpadding="0">
 <tr valign="top">
-<td class="side" width="150">
-<a class="btn" href="index.html">Home</a>
-<a class="btn on" href="tools.html">Tools</a>
-<a class="btn" href="games.html">Games</a>
-<a class="btn" href="other.html">Other Stuff</a>
-<a class="btn" href="about.html">About</a>
-<a class="btn" href="guestbook.html">Guestbook</a>
-<a class="btn" href="credits.html">Credits</a>
-<div class="sidebits">
-<b>Put my button on your site!!</b><br>
-<img src="img/btn-woahsoft.gif" width="88" height="31" alt="WoahSoft button"><br><br>
-<img src="img/btn-800.gif" width="88" height="31" alt="looks best in 800 x 600"><br>
-<img src="img/btn-comic.gif" width="88" height="31" alt="made with Comic Sans"><br>
-<img src="img/btn-claude.gif" width="88" height="31" alt="typed by Claude">
+<td class="main">
+<h3 class="date">Wednesday, December 23, 2026</h3>
+<div class="post">
+<a name="openutau"></a>
+<h2>OpenUTAU Mobile Woah Fork 0.2.4 <img src="img/new.gif" width="40" height="17" alt="NEW!"></h2>
+<img src="img/utau.jpg" width="96" height="96" border="0" align="right" hspace="8" vspace="4" alt="OpenUTAU Mobile Woah Fork icon"><p>This is my version of OpenUtau Mobile, which is a singing synth for your phone. In this update
+two finger panning works with the pitch pen, and it doesn't hang on the loading screen anymore.</p>
+<p>What's different from the normal one: you can drag a part from anywhere on it, you can hold a part to pick it up, and the home
+screen buttons fit in portrait. It installs next to the original, so you can keep both.</p>
+<p>It's for Android (ARM64) and it's 181 MB. <b>There's no download yet</b> because the repo is private right now.</p>
+<p>The original is <a href="https://github.com/vocoder712/OpenUtauMobile">OpenUtau Mobile</a> by vocoder712 and contributors.</p>
+<p class="foot">Posted in <a href="tools.html">Tools</a> | <a href="archive.html">Archive</a></p>
+</div>
+<h3 class="date">Saturday, November 7, 2026</h3>
+<div class="post">
+<a name="henkan"></a>
+<h2>Henkan</h2>
+<a href="img/henkan.jpg"><img src="img/henkan_s.jpg" width="190" height="178" border="2" align="right" hspace="8" vspace="4" alt="The Henkan window"></a><p>Henkan turns an UTAU voicebank into a VOCALOID voicebank and installs it in your editor. It listens to the
+recordings to find where every sound starts and ends, and then it runs the VOCALOID3 DBTool by itself, so you don't have to add
+hundreds of sounds by hand.</p>
+<p>It goes backwards too. It can change V3 and V4 voicebanks so VOCALOID2 can sing them.</p>
+<p>You need Windows, Python 3.10 or newer, and your own copy of the VOCALOID3 developer kit. I can't give you that part.</p>
+<p class="foot"><a href="https://github.com/GooberNiko/Henkan/releases/latest"><b>Download</b></a> | <a href="https://github.com/GooberNiko/Henkan"><b>Source</b></a> | Posted in <a href="tools.html">Tools</a> | <a href="archive.html">Archive</a></p>
+</div>
+<h3 class="date">Saturday, October 24, 2026</h3>
+<div class="post">
+<a name="ezdiff"></a>
+<h2>EZ-Diffsinger</h2>
+<p>This is a Google Colab notebook for training your own DiffSinger singing voice. It's a rewrite of the
+community one. Setup is faster, and if something fails it tells you what it was. When it's done you get a voicebank for OpenUtau.</p>
+<p>The notebook it's based on is by usamireko, and before that MLo7Ghinsan and Kei.</p>
+<p class="foot"><a href="https://github.com/GooberNiko/EZ-Diffsinger"><b>Get the notebook</b></a> | Posted in <a href="tools.html">Tools</a> | <a href="archive.html">Archive</a></p>
+</div>
+<h3 class="date">Tuesday, October 6, 2026</h3>
+<div class="post">
+<a name="voca"></a>
+<h2>Vocahansments 0.1</h2>
+<a href="img/voca.jpg"><img src="img/voca_s.jpg" width="190" height="103" border="2" align="right" hspace="8" vspace="4" alt="VOCALOID4 with a dark theme and the theme editor open"></a><p>Mods for the VOCALOID4 editor. It adds:</p>
+<ul>
+<li>a knife that cuts notes in half
+<li>a pen for drawing pitch right on the piano roll
+<li>a pitch curve that updates while you work
+<li>themes, so you can change all the colors
+<li>gravity, if you want your notes to fall down
+</ul>
+<p>It's 260 KB. You need Windows and your own VOCALOID4 (the 32 bit editor). Close VOCALOID4 before you install it. This isn't made by
+Yamaha.</p>
+<p class="foot"><a href="https://github.com/GooberNiko/Vocahansments/releases/download/v0.1/Vocahansments-0.1.zip"><b>Download</b></a> | <a href="https://github.com/GooberNiko/Vocahansments"><b>Source</b></a> | Posted in <a href="tools.html">Tools</a> | <a href="archive.html">Archive</a></p>
+</div>
+<h3 class="date">Thursday, September 10, 2026</h3>
+<div class="post">
+<a name="terminal"></a>
+<h2>Woah's Terminal 1.0.0</h2>
+<p>A terminal for Windows. It has tabs, split screens, background images and see-through windows, and you can change
+all the keys. The cursor slides when you type. Settings are in a separate program so you don't have to edit a text file.</p>
+<p>It's 334 KB and there's no installer. Unzip it and run woahterm.exe.</p>
+<p class="foot"><a href="https://github.com/GooberNiko/woahs-custom-terminal/releases/download/v1.0.0/woahs-terminal-v1.0.0-win64.zip"><b>Download</b></a> | <a href="https://github.com/GooberNiko/woahs-custom-terminal"><b>Source</b></a> | Posted in <a href="tools.html">Tools</a> | <a href="archive.html">Archive</a></p>
+</div>
+<h3 class="date">Friday, August 28, 2026</h3>
+<div class="post">
+<a name="scratch"></a>
+<h2>Scratch MCP</h2>
+<p>This lets an AI build Scratch projects in the editor you have open. You can watch the blocks show up. It can
+add sprites and sounds, click the green flag, and take a picture of the stage to see if it worked.</p>
+<p>It's a Chrome extension plus a small Node.js server. The instructions are on the GitHub page.</p>
+<p class="foot"><a href="https://github.com/GooberNiko/scratch-mcp"><b>Get it</b></a> | Posted in <a href="tools.html">Tools</a> | <a href="archive.html">Archive</a></p>
 </div>
 </td>
-<td class="body">
-<p>Programs that do something. Click a picture to make it bigger.</p>
-<a name="openutau"></a>
-<table class="item" width="100%" border="0" cellspacing="0" cellpadding="5">
-<tr><td class="bar"><b>OpenUTAU Mobile Woah Fork</b> <img src="img/new.gif" width="40" height="17" alt="NEW!"></td></tr>
-<tr><td>
-<p>My version of OpenUtau Mobile, the singing synth, for your phone. You can drag a part from anywhere on it or hold
-one to pick it up, and the home screen buttons fit in portrait. It has its own name and icon so it installs next to the
-original one.</p>
-<p>Based on <a href="https://github.com/vocoder712/OpenUtauMobile">OpenUtau Mobile</a> by vocoder712 and contributors.</p>
-<table class="facts" border="1" cellspacing="0" cellpadding="3">
-<tr><td><b>Runs on</b></td><td>Android (ARM64)</td></tr>
-<tr><td><b>Version</b></td><td>0.2.4</td></tr>
-<tr><td><b>Size</b></td><td>181 MB</td></tr>
-<tr><td><b>License</b></td><td>Apache 2.0</td></tr>
-</table>
-<p><b>No download yet.</b> The repo is private right now.</p>
+<td class="side" width="180">
+<h4>About</h4>
+<p>I'm Woah. I make programs and games and post them here. WoahSoft isn't a real company. <a href="about.html">More</a></p>
+<h4>Tools</h4>
+<p><a href="tools.html#openutau">OpenUTAU Mobile Woah Fork</a><br>
+<a href="tools.html#henkan">Henkan</a><br>
+<a href="tools.html#ezdiff">EZ-Diffsinger</a><br>
+<a href="tools.html#voca">Vocahansments</a><br>
+<a href="tools.html#terminal">Woah's Terminal</a><br>
+<a href="tools.html#scratch">Scratch MCP</a></p>
+<h4>Games</h4>
+<p><a href="games.html#vibri">Vib-Ribbon Web</a><br>
+<a href="games.html#graphwar">Graphwar AI</a><br>
+<a href="games.html#darty">DartyBoy</a></p>
+<h4>Other repos</h4>
+<p><a href="https://github.com/GooberNiko/newgooberniko-web">newgooberniko-web</a><br>
+<a href="https://github.com/GooberNiko/gooberwebsitr">gooberwebsitr</a><br>
+<a href="https://github.com/GooberNiko/soundsforwebsiteonneocities">soundsforwebsite<wbr>onneocities</a><br>
+<a href="https://github.com/GooberNiko/woahsoft">woahsoft</a> (this site)</p>
+<h4>Links</h4>
+<p><a href="https://gooberniko.github.io/newgooberniko-web/">My main website</a><br>
+<a href="https://github.com/GooberNiko">GitHub</a><br>
+<a href="https://www.youtube.com/@goober_niko">YouTube</a><br>
+<a href="https://www.tumblr.com/blog/woah29x">Tumblr</a><br>
+<a href="https://x.com/woah_02">Twitter</a></p>
 </td></tr></table>
-
-<a name="henkan"></a>
-<table class="item" width="100%" border="0" cellspacing="0" cellpadding="5">
-<tr><td class="bar"><b>Henkan</b></td></tr>
-<tr><td>
-<a href="img/henkan.jpg"><img class="shot" src="img/henkan_s.jpg" width="190" height="178" align="right" border="2" alt="Henkan screenshot"></a>
-<p>Turns an UTAU voicebank into a VOCALOID one and installs it in your editor. It can also make V3 and V4 banks
-sing in VOCALOID2. It listens to the audio to find where each sound starts, then runs the DBTool for you so you don't
-have to click a button 790 times.</p>
-<table class="facts" border="1" cellspacing="0" cellpadding="3">
-<tr><td><b>Runs on</b></td><td>Windows, Python 3.10+</td></tr>
-<tr><td><b>You need</b></td><td>your own VOCALOID3 developer kit</td></tr>
-<tr><td><b>License</b></td><td>MIT</td></tr>
-</table>
-<img src="img/bullet.gif" width="11" height="11" alt="*"> <a href="https://github.com/GooberNiko/Henkan/releases/latest">Download the latest version</a><br>
-<img src="img/bullet.gif" width="11" height="11" alt="*"> <a href="https://github.com/GooberNiko/Henkan">Source code</a>
-</td></tr></table>
-
-<a name="voca"></a>
-<table class="item" width="100%" border="0" cellspacing="0" cellpadding="5">
-<tr><td class="bar"><b>Vocahansments</b></td></tr>
-<tr><td>
-<a href="img/voca.jpg"><img class="shot" src="img/voca_s.jpg" width="190" height="103" align="right" border="2" alt="VOCALOID4 with the theme editor open"></a>
-<p>Mods for the VOCALOID4 editor. You get a knife to cut notes in half, a pen to draw pitch with, a live pitch curve,
-and themes. There's also gravity, so the notes can fall over. Yes it's spelled wrong.</p>
-<p>Close VOCALOID4 before you install it. Not affiliated with Yamaha.</p>
-<table class="facts" border="1" cellspacing="0" cellpadding="3">
-<tr><td><b>Runs on</b></td><td>Windows, VOCALOID4 Editor (32 bit)</td></tr>
-<tr><td><b>Version</b></td><td>0.1</td></tr>
-<tr><td><b>Size</b></td><td>260 KB</td></tr>
-</table>
-<img src="img/bullet.gif" width="11" height="11" alt="*"> <a href="https://github.com/GooberNiko/Vocahansments/releases/download/v0.1/Vocahansments-0.1.zip">Download (260 KB)</a><br>
-<img src="img/bullet.gif" width="11" height="11" alt="*"> <a href="https://github.com/GooberNiko/Vocahansments">Source code</a>
-</td></tr></table>
-
-<a name="terminal"></a>
-<table class="item" width="100%" border="0" cellspacing="0" cellpadding="5">
-<tr><td class="bar"><b>Woah's Terminal</b></td></tr>
-<tr><td>
-<p>A terminal for Windows, written in C. It has tabs, splits, background images and a cursor that slides. The
-settings are in their own program. No installer, just unzip it and run woahterm.exe.</p>
-<table class="facts" border="1" cellspacing="0" cellpadding="3">
-<tr><td><b>Runs on</b></td><td>Windows</td></tr>
-<tr><td><b>Version</b></td><td>1.0.0</td></tr>
-<tr><td><b>Size</b></td><td>334 KB</td></tr>
-</table>
-<img src="img/bullet.gif" width="11" height="11" alt="*"> <a href="https://github.com/GooberNiko/woahs-custom-terminal/releases/download/v1.0.0/woahs-terminal-v1.0.0-win64.zip">Download (334 KB)</a><br>
-<img src="img/bullet.gif" width="11" height="11" alt="*"> <a href="https://github.com/GooberNiko/woahs-custom-terminal">Source code</a>
-</td></tr></table>
-
-<a name="ezdiff"></a>
-<table class="item" width="100%" border="0" cellspacing="0" cellpadding="5">
-<tr><td class="bar"><b>EZ-Diffsinger</b></td></tr>
-<tr><td>
-<p>A remake of the community DiffSinger notebook, for training a singing voice. Setup is quicker, and when something
-breaks it tells you what broke. At the end it makes an OpenUtau voicebank.</p>
-<p>The original notebook is by usamireko, MLo7Ghinsan and Kei.</p>
-<table class="facts" border="1" cellspacing="0" cellpadding="3">
-<tr><td><b>Runs on</b></td><td>Google Colab</td></tr>
-<tr><td><b>File</b></td><td>one .ipynb notebook</td></tr>
-</table>
-<img src="img/bullet.gif" width="11" height="11" alt="*"> <a href="https://github.com/GooberNiko/EZ-Diffsinger">Get the notebook</a>
-</td></tr></table>
-
-<a name="scratch"></a>
-<table class="item" width="100%" border="0" cellspacing="0" cellpadding="5">
-<tr><td class="bar"><b>Scratch MCP</b></td></tr>
-<tr><td>
-<p>Lets an AI make Scratch projects while you watch. The blocks show up right in the editor you have open. It can also
-add sprites and sounds, press the green flag, and look at the stage.</p>
-<table class="facts" border="1" cellspacing="0" cellpadding="3">
-<tr><td><b>Runs on</b></td><td>Chrome 111+ and Node.js</td></tr>
-</table>
-<img src="img/bullet.gif" width="11" height="11" alt="*"> <a href="https://github.com/GooberNiko/scratch-mcp">Get it / how to install</a>
-</td></tr></table>
-
-</td></tr>
-<tr><td class="foot" colspan="2" align="center">
-<a href="index.html">Home</a> | <a href="tools.html">Tools</a> | <a href="games.html">Games</a> | <a href="other.html">Other Stuff</a> | <a href="about.html">About</a> | <a href="guestbook.html">Guestbook</a> | <a href="credits.html">Credits</a><br>
-WoahSoft is not a real company. Everything on here is free.
-</td></tr>
-</table>
-
+<hr width="760">
+<p class="end" align="center"><a href="index.html">Home</a> | <a href="tools.html">Tools</a> | <a href="games.html">Games</a> | <a href="archive.html">Archive</a> | <a href="about.html">About</a><br>WoahSoft, 2026. Everything here is free.</p>
 </body>
 </html>

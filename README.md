@@ -1,20 +1,13 @@
 # WoahSoft
 
-The website for WoahSoft, which is not a real company. It's where I put my programs and games.
+My website, where I post the programs and games I make: https://gooberniko.github.io/woahsoft/
 
-https://gooberniko.github.io/woahsoft/
+It's a blog in plain HTML that's supposed to look like a 90s Netscape site. No scripts and nothing to build. Open `index.html`.
 
-It's plain HTML, made to look like a homemade site from 2002. There's nothing to build. Open `index.html`.
+- `index.html` has every post
+- `tools.html` and `games.html` have the posts for each one
+- `archive.html` is the list of posts
+- `about.html` is about me
+- `software.html` just sends old links to Tools
 
-| File | What it is |
-| --- | --- |
-| `index.html` | Home, news and music |
-| `tools.html` | WoahSoft Tools |
-| `games.html` | WoahSoft Games |
-| `other.html` | The rest of my GitHub, and the monkey |
-| `about.html` | About |
-| `guestbook.html` | Guestbook. It doesn't save anything. The old entries are made up. |
-| `credits.html` | Credits that scroll along with the theme song |
-| `software.html` | The old address. Sends you to Tools. |
-
-`midi/` has the original songs and `audio/` has the MP3s that actually play.
+To add a post, copy one of the `<div class="post">` blocks in `index.html`, then add it to Tools or Games and to the archive.
