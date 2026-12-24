@@ -1,96 +1,48 @@
-<!DOCTYPE html>
-<html>
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<title>WoahSoft :: Guestbook</title>
-<link rel="stylesheet" href="style.css">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width">
+<title>WoahSoft - Guestbook</title>
+<link rel="stylesheet" type="text/css" href="style.css">
 </head>
-<body>
+<body bgcolor="#26336f" background="img/bg.gif" text="#000000" link="#0000cc" vlink="#660099">
 
-<div class="page">
-
-  <div class="header">
-    <img class="logo" src="img/logo.png" alt="WoahSoft">
-    <div class="underconstruction">
-      <span class="wiggle">&#9998;</span> PLEASE SIGN THE GUESTBOOK <span class="wiggle">&#9998;</span>
-    </div>
-  </div>
-
-  <div class="ticker"><span>&nbsp;&nbsp;GUESTBOOK &nbsp;&nbsp;///&nbsp;&nbsp; entries are not moderated because there is nobody to moderate them &nbsp;&nbsp;///&nbsp;&nbsp; entry #7 has been here since the beginning and we do not know who wrote it &nbsp;&nbsp;///&nbsp;&nbsp; be nice &nbsp;&nbsp;</span></div>
-
-  <div class="navbar">
-    <a href="index.html">HOME</a>
-    <a href="software.html">SOFTWARE</a>
-    <a href="about.html">ABOUT US</a>
-    <a href="guestbook.html" class="here">GUESTBOOK</a>
-    <a href="credits.html">CREDITS</a>
-  </div>
-
-  <div class="cols">
-
-    <div class="sidebar">
-      <div class="sidebox">
-        <h4>&#9658; MENU</h4>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="software.html">Downloads</a></li>
-          <li><a href="about.html">About WoahSoft</a></li>
-          <li><a href="guestbook.html">Guestbook</a></li>
-        </ul>
-      </div>
-
-      <div class="sidebox">
-        <h4>&#9658; RULES</h4>
-        <div style="font-size:11px;line-height:1.6">
-          1. Be nice.<br>
-          2. No HTML.<br>
-          3. HTML is allowed actually.<br>
-          4. Do not reply to entry #7.<br>
-          5. Do not reply to the bear guy.
-        </div>
-      </div>
-
-      <div class="sidebox" style="text-align:center">
-        <h4>&#9658; BADGES</h4>
-        <img class="badge" src="img/badges/56k.svg" alt="56k friendly" width="88" height="31">
-      </div>
-    </div>
-
-    <div class="content">
-
-      <h1>&#9998; Guestbook</h1>
-
-      <p>
-        Leave a message. It will appear below, in the sense that it will appear
-        below on your screen, for you, until you close the tab. There is no
-        database. There has never been a database.
-      </p>
-
-      <div class="prog">
-        <h3>Sign the book</h3>
-        <form onsubmit="signBook(event)">
-          <div style="font-size:13px;margin-bottom:6px">
-            <b>Your name:</b><br>
-            <input type="text" id="gname" maxlength="40" style="width:220px;font-family:inherit;padding:2px" placeholder="e.g. a visitor">
-          </div>
-          <div style="font-size:13px;margin-bottom:6px">
-            <b>Your homepage (optional):</b><br>
-            <input type="text" id="gsite" maxlength="60" style="width:220px;font-family:inherit;padding:2px" placeholder="http://">
-          </div>
-          <div style="font-size:13px;margin-bottom:8px">
-            <b>Message:</b><br>
-            <textarea id="gmsg" rows="4" maxlength="400" style="width:96%;font-family:inherit;padding:2px" placeholder="cool site"></textarea>
-          </div>
-          <button type="submit" class="dlbtn" style="font-family:inherit;cursor:pointer">&#9998; SIGN IT</button>
-          <span style="font-size:11px;color:#777">(not saved anywhere, ever)</span>
-        </form>
-      </div>
-
-      <hr class="fancy">
-
-      <h2>&#9658; Recent Signatures</h2>
-
-      <div id="entries">
+<table class="main" width="780" align="center" border="0" cellspacing="0" cellpadding="0" bgcolor="#ffffff">
+<tr><td class="top" colspan="2" align="center">
+<a href="index.html"><img src="img/logo.gif" width="560" height="144" border="0" alt="WoahSoft - Giving you Vibecoded Slop Scince 2026!"></a>
+</td></tr>
+<tr valign="top">
+<td class="side" width="150">
+<a class="btn" href="index.html">Home</a>
+<a class="btn" href="tools.html">Tools</a>
+<a class="btn" href="games.html">Games</a>
+<a class="btn" href="other.html">Other Stuff</a>
+<a class="btn" href="about.html">About</a>
+<a class="btn on" href="guestbook.html">Guestbook</a>
+<a class="btn" href="credits.html">Credits</a>
+<div class="sidebits">
+<b>Put my button on your site!!</b><br>
+<img src="img/btn-woahsoft.gif" width="88" height="31" alt="WoahSoft button"><br><br>
+<img src="img/btn-800.gif" width="88" height="31" alt="looks best in 800 x 600"><br>
+<img src="img/btn-comic.gif" width="88" height="31" alt="made with Comic Sans"><br>
+<img src="img/btn-claude.gif" width="88" height="31" alt="typed by Claude">
+</div>
+</td>
+<td class="body">
+<h1>Guestbook</h1>
+<p>Sign it! It only shows up on your screen though. Nothing gets saved, I don't have a server.</p>
+<form id="book" action="#">
+<table class="sign" border="1" cellspacing="0" cellpadding="5">
+<tr><td><label for="gname"><b>Name</b></label></td><td><input type="text" id="gname" size="28" maxlength="40"></td></tr>
+<tr><td><label for="gsite"><b>Website</b></label></td><td><input type="text" id="gsite" size="28" maxlength="60"></td></tr>
+<tr valign="top"><td><label for="gmsg"><b>Message</b></label></td><td><textarea id="gmsg" rows="4" cols="34" maxlength="400"></textarea></td></tr>
+<tr><td>&nbsp;</td><td><input type="submit" value="Sign it"> <span id="gnote"></span></td></tr>
+</table>
+</form>
+<h2>From the old website</h2>
+<p class="small">These are made up. They were on the old site and I liked them.</p>
+<div id="entries">
 
         <div class="guest">
           <span class="who">Dave_98</span>
@@ -491,31 +443,13 @@
 
       </div>
 
-      <p style="text-align:center;font-size:12px;color:#666677;margin-top:18px">
-        &laquo; older entries were lost when the file was overwritten &raquo;
-      </p>
+</td></tr>
+<tr><td class="foot" colspan="2" align="center">
+<a href="index.html">Home</a> | <a href="tools.html">Tools</a> | <a href="games.html">Games</a> | <a href="other.html">Other Stuff</a> | <a href="about.html">About</a> | <a href="guestbook.html">Guestbook</a> | <a href="credits.html">Credits</a><br>
+WoahSoft is not a real company. Everything on here is free.
+</td></tr>
+</table>
 
-    </div>
-  </div>
-
-  <div class="footer">
-    <span class="blink">*</span>
-    WoahSoft &mdash; Giving you Vibecoded Slop Scince 2026!
-    <span class="blink">*</span>
-    <br>
-    <a href="index.html">home</a> |
-    <a href="software.html">software</a> |
-    <a href="about.html">about</a> |
-    <a href="guestbook.html">guestbook</a> |
-    <a href="credits.html">credits</a>
-    <div class="disclaim">
-      Guestbook entries reflect the views of their authors and, in one case, of
-      nobody we can identify.
-    </div>
-  </div>
-
-</div>
-
-<script src="script.js"></script>
+<script type="text/javascript" src="script.js"></script>
 </body>
 </html>
